@@ -1,0 +1,133 @@
+/*TABLETS*/
+
+@media (max-width:768px){
+
+    .container{
+
+        padding:20px;
+
+    }
+
+    .calculator{
+
+        width:100%;
+
+        max-width:430px;
+
+        padding:20px;
+
+    }
+
+    .calculator-header h1{
+
+        font-size:20px;
+
+    }
+
+    .display{
+
+        font-size:34px;
+
+    }
+
+    .btn{
+
+        height:65px;
+
+        font-size:20px;
+
+    }
+
+}
+
+/* MOBILE*/
+
+@media (max-width:480px){
+
+    .container{
+
+        padding:10px;
+
+    }
+
+    .calculator{
+
+        border-radius:20px;
+
+        padding:15px;
+
+    }
+
+    .calculator-header{
+
+        margin-bottom:20px;
+
+    }
+
+    .calculator-header h1{
+
+        font-size:18px;
+
+    }
+
+    .theme-btn{
+
+        width:40px;
+
+        height:40px;
+
+    }
+
+    .display{
+
+        font-size:30px;
+
+    }
+
+    .history-display{
+
+        font-size:12px;
+
+    }
+
+    .scientific-buttons{
+
+        gap:8px;
+
+    }
+
+    .buttons{
+
+        gap:8px;
+
+    }
+
+    .btn{
+
+        height:55px;
+
+        font-size:18px;
+
+        border-radius:15px;
+
+    }
+
+    .equals{
+
+        height:118px;
+
+    }
+
+}
+
+/* LARGE SCREENS */
+
+@media (min-width:1400px){
+
+    .calculator{
+
+        width:470px;
+
+    }
+
+}

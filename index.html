@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Scientific Calculator</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="calculator">
+
+            <!-- Header -->
+            <header class="calculator-header">
+
+                <h1>Scientific Calculator</h1>
+
+                <button
+                    id="theme-btn"
+                    class="theme-btn"
+                    aria-label="Toggle Theme">
+
+                    🌙
+
+                </button>
+
+            </header>
+
+            <!-- Calculator Display -->
+            <section class="display-container">
+
+                <div
+                    id="history-display"
+                    class="history-display">
+
+                    No calculations yet
+
+                </div>
+
+                <input
+                    type="text"
+                    id="display"
+                    class="display"
+                    value="0"
+                    readonly>
+
+            </section>
+
+            <!-- Scientific Functions -->
+            <section class="scientific-buttons">
+
+                <button class="btn function">√</button>
+                <button class="btn function">x²</button>
+                <button class="btn function">(</button>
+                <button class="btn function">)</button>
+                <button class="btn function">%</button>
+
+            </section>
+
+            <!-- Main Calculator -->
+            <section class="buttons">
+
+                <button class="btn clear">AC</button>
+                <button class="btn delete">⌫</button>
+                <button class="btn operator">÷</button>
+                <button class="btn operator">×</button>
+
+                <button class="btn number">7</button>
+                <button class="btn number">8</button>
+                <button class="btn number">9</button>
+                <button class="btn operator">−</button>
+
+                <button class="btn number">4</button>
+                <button class="btn number">5</button>
+                <button class="btn number">6</button>
+                <button class="btn operator">+</button>
+
+                <button class="btn number">1</button>
+                <button class="btn number">2</button>
+                <button class="btn number">3</button>
+                <button class="btn equals">=</button>
+
+                <button class="btn number zero">0</button>
+                <button class="btn number">.</button>
+
+            </section>
+
+        </section>
+
+    </main>
+
+<script src="js/calculator.js"></script>
+<script src="js/keyboard.js"></script>
+<script src="js/theme.js"></script>
+</body>
+
+</html>
